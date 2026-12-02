@@ -1,11 +1,12 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFrameworks>net472;net8.0</TargetFrameworks>
+    <TargetFrameworks>net472;net10.0</TargetFrameworks>
+    <RollForward>LatestMajor</RollForward>
     <OptionStrict>On</OptionStrict>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Opc.UaFx.Client" Version="2.57.0" />
+    <PackageReference Include="Opc.UaFx.Client" Version="2.59.0" />
   </ItemGroup>
 </Project>
