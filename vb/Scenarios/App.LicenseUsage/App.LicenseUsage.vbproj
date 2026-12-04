@@ -2,7 +2,8 @@
   <Import Condition=" '$(EAZFUSCATOR_NET_HOME)' != '' and Exists('$(EAZFUSCATOR_NET_HOME)\Integration\MSBuild\Eazfuscator.NET.targets') " Project="$(EAZFUSCATOR_NET_HOME)\Integration\MSBuild\Eazfuscator.NET.targets" />
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFrameworks>net472;net8.0</TargetFrameworks>
+    <TargetFrameworks>net472;net10.0</TargetFrameworks>
+    <RollForward>LatestMajor</RollForward>
     <OptionStrict>On</OptionStrict>
   </PropertyGroup>
 
@@ -14,6 +15,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Opc.UaFx.Advanced" Version="2.57.0" />
+    <PackageReference Include="Opc.UaFx.Advanced" Version="2.59.0" />
   </ItemGroup>
 </Project>
